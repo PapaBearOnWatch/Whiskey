@@ -1,0 +1,258 @@
+[
+  {
+    "id": "aarp-1",
+    "title": "Scams and Fraud: What to Watch Out For",
+    "publishedAt": "Tue, 14 Oct 26 12:00:00 +0000",
+    "url": "https://www.aarp.org/money/scams-fraud/",
+    "source": "AARP",
+    "collectedAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "ftc-1",
+    "title": "How to Avoid Fraud",
+    "publishedAt": "Mon, 13 Oct 26 12:00:00 +0000",
+    "url": "https://consumer.ftc.gov/articles/how-avoid-fraud",
+    "source": "FTC",
+    "collectedAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "cisa-1",
+    "title": "Satel Netco Design",
+    "publishedAt": "Thu, 08 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-281-03",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.603Z"
+  },
+  {
+    "id": "cisa-2",
+    "title": "Grid Protection Alliance openPDC and openHistorian",
+    "publishedAt": "Thu, 08 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-281-02",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-3",
+    "title": "Red Lion Controls N-Tron 700 Series",
+    "publishedAt": "Thu, 08 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-281-01",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-4",
+    "title": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data",
+    "publishedAt": "Thu, 08 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-5",
+    "title": "Johnson Controls EasyIO FG",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-01",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-6",
+    "title": "Hitachi Energy REB500",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-05",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-7",
+    "title": "Hitachi Energy Asset Suite",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-03",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.605Z"
+  },
+  {
+    "id": "cisa-8",
+    "title": "Hitachi Energy SOI",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-04",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-9",
+    "title": "Hitachi Energy RTU500",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-06",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-10",
+    "title": "Savannah lwIP SMTP client",
+    "publishedAt": "Tue, 06 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-02",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-11",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "publishedAt": "Sun, 04 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/10/04/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-12",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "publishedAt": "Fri, 02 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/10/02/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-13",
+    "title": "Meari IoT Cloud Platform OpenAPI Service",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-06",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-14",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/10/01/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-15",
+    "title": "Johnson Controls EasyIO Neo Series EC and CW Controllers",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-04",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-16",
+    "title": "Armatura LLC Armatura One",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-01",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-17",
+    "title": "CISA Malcolm",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-254-01",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-18",
+    "title": "Monta monta.app",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-02",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-19",
+    "title": "ABB Protection and Control IED Manager PCM600",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-03",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-20",
+    "title": "Johnson Controls EasyIO Neo Series EC and CW Controllers",
+    "publishedAt": "Thu, 01 Oct 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-274-05",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-21",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "publishedAt": "Wed, 30 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/09/30/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-22",
+    "title": "Anjvision YSSD-RTMP-H5",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-05",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-23",
+    "title": "Viidure Dashcam Android Application",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-07",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-24",
+    "title": "VIVOTEK Camera Firmware",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-03",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-25",
+    "title": "MikroTik RouterOS",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-06",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-26",
+    "title": "Toptech TMS7 and TopHAT",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-02",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-27",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/09/29/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-28",
+    "title": "Baicells Nova 430H",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-04",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-29",
+    "title": "Lantronix G520 Series Cellular Gateway",
+    "publishedAt": "Tue, 29 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-01",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  },
+  {
+    "id": "cisa-30",
+    "title": "Critical Zero-Day Vulnerabilities Exploited in Citrix NetScaler ADC, Gateway",
+    "publishedAt": "Sun, 27 Sep 26 12:00:00 +0000",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/09/27/critical-zero-day-vulnerabilities-exploited-citrix-netscaler-adc-gateway",
+    "source": "CISA",
+    "collectedAt": "2026-10-10T05:51:32.606Z"
+  }
+]

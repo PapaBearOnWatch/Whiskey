@@ -29,3 +29,41 @@ dist-ssr
 /playwright/.cache/
 .last-run.json
 .dyad/
+
+release/
+
+# --- Whiskey additions ---
+
+# Seed cache: the tracked copy is research-cache.seed.json (draft-free).
+# The working copy holds local/generated draft state and stays untracked.
+/whiskey-backend/research-cache.json
+
+# Redundant copy of the root tsconfig.app.json (unreferenced by the build).
+/src/tsconfig.app.json
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Backup / editor scratch files
+*.bak
+*.bak2
+*.orig
+*.rej
+*.backup.js
+
+# Stale hashed Vite bundle at repo root (real output lives in dist/)
+/index-*.js
+
+# Local test artifacts (the test scripts themselves stay tracked)
+/test-results.json
+
+# Review bundles
+whiskey-backend/*.zip
+
+# Recovery snapshots
+/whiskey-*-before-recovery.js.txt
+
+# Local environment / credentials (none present today - guard for the future)
+.env
+.env.*
+!.env.example
